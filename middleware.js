@@ -10,7 +10,7 @@ const REDIRECTS = {
 };
 
 export function middleware(request) {
-  const destination = REDIRECTS[request.nextUrl.hostname];
+  const destination = REDIRECTS[new URL(request.url).hostname];
   if (destination) {
     return Response.redirect(destination, 308);
   }
