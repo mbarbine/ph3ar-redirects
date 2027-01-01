@@ -1,9 +1,9 @@
 {
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "code\\.ph3ar\\.com" }], "destination": "https://github.com/ph3ar", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "events\\.ph3ar\\.com" }], "destination": "https://portal.nova-labs.org/event-4408242", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "facebook\\.ph3ar\\.com" }], "destination": "https://ph3ar.com", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "twitch\\.ph3ar\\.com" }], "destination": "https://www.twitch.tv/friendsofph3ar", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "stream\\.ph3ar\\.com" }], "destination": "https://www.twitch.tv/friendsofph3ar", "permanent": true }
+    { "source": "/:path*", "has": [{ "type": "host", "value": "code.ph3ar.com" }], "destination": "https://github.com/ph3ar", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "events.ph3ar.com" }], "destination": "https://portal.nova-labs.org/event-4408242", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "facebook.ph3ar.com" }], "destination": "https://ph3ar.com", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "twitch.ph3ar.com" }], "destination": "https://www.twitch.tv/friendsofph3ar", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "stream.ph3ar.com" }], "destination": "https://www.twitch.tv/friendsofph3ar", "permanent": true }
   ]
 }
